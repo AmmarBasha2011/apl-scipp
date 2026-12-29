@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة scipp للغة APL
 
 مكتبة scipp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `scipp`.
